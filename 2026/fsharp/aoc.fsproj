@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>aoc</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <!-- F# compiles files in order: shared helpers, then every day (Days.props, generated), then the runner -->
+  <ItemGroup>
+    <Compile Include="AoC.fs" />
+  </ItemGroup>
+  <Import Project="Days.props" />
+  <ItemGroup>
+    <Compile Include="Days.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
