@@ -1,0 +1,2 @@
+# Don't publish the inputs
+day-*/*.txt
