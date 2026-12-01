@@ -1,0 +1,5 @@
+# Don't publish the inputs
+Day*/*.txt
+# Build output
+bin/
+obj/
