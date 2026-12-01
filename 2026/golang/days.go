@@ -2,4 +2,10 @@
 
 package main
 
-var days = map[int]solution{}
+import (
+	day01 "aoc/day-01"
+)
+
+var days = map[int]solution{
+	1: {day01.Part1, day01.Part2},
+}
