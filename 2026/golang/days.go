@@ -4,8 +4,10 @@ package main
 
 import (
 	day01 "aoc/day-01"
+	day02 "aoc/day-02"
 )
 
 var days = map[int]solution{
 	1: {day01.Part1, day01.Part2},
+	2: {day02.Part1, day02.Part2},
 }
