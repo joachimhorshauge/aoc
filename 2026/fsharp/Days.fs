@@ -7,4 +7,5 @@ let days: Map<int, Day> =
     Map.ofList
         [ 1, { RunPart1 = Day01.Part1.part1 >> answer; RunPart2 = Day01.Part2.part2 >> answer; Tests = Day01.Test.tests }
           2, { RunPart1 = Day02.Part1.part1 >> answer; RunPart2 = Day02.Part2.part2 >> answer; Tests = Day02.Test.tests }
+          3, { RunPart1 = Day03.Part1.part1 >> answer; RunPart2 = Day03.Part2.part2 >> answer; Tests = Day03.Test.tests }
         ]
